@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "home-credit": {
+      "command": "py",
+      "args": ["-3.13", "mcp_server.py"],
+      "cwd": "C:/Users/Amr/Downloads/home-credit-default-risk"
+    }
+  }
+}

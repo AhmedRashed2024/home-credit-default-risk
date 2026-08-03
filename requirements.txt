@@ -1,0 +1,16 @@
+# Streamlit app
+streamlit>=1.40
+pandas>=2.2
+altair>=5.4
+
+# build_db.py
+numpy>=2.0
+
+# MCP server and client
+mcp[cli]>=2.0
+anyio>=4.6
+
+# TLS bundle; agent.py falls back to this when the system store is incomplete
+certifi>=2025.1
+
+# The Groq calls in nl2sql.py use urllib from the standard library -- no SDK needed.

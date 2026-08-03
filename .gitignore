@@ -1,0 +1,19 @@
+# Secrets - never commit
+.env
+.schema_cache.json
+
+# Generated database
+home_credit.db
+home_credit.db-wal
+home_credit.db-shm
+
+# Raw Kaggle data
+*.csv
+# ...except the column dictionary, which lookup_column reads at runtime
+!HomeCredit_columns_description.csv
+
+# Empty/corrupt leftover
+home_credit_pipeline.docx
+
+__pycache__/
+*.pyc
